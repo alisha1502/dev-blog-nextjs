@@ -1,0 +1,45 @@
+---
+title: "Next.js vs React — What's the Difference?"
+date: "2024-04-01"
+tags: ["nextjs", "react", "webdev"]
+excerpt: "React is a library, Next.js is a framework built on top of React. Let's break down the key differences every developer should know."
+author: "Alisha Banka"
+---
+
+## What is React?
+
+React is a **JavaScript library** for building user interfaces.
+It only handles the VIEW layer of your application.
+
+```jsx
+// Plain React — you handle everything yourself
+function App() {
+  return <h1>Hello World</h1>;
+}
+```
+
+## What is Next.js?
+
+Next.js is a **React framework** that adds powerful features on top of React:
+
+- ✅ File-based routing (no react-router needed)
+- ✅ Server Side Rendering (SSR)
+- ✅ Static Site Generation (SSG)
+- ✅ API Routes
+- ✅ Image Optimization
+- ✅ SEO with Metadata API
+
+## Key Differences
+
+| Feature       | React                 | Next.js                |
+| ------------- | --------------------- | ---------------------- |
+| Routing       | Manual (react-router) | Automatic (file-based) |
+| Data fetching | useEffect             | Server Components      |
+| SEO           | Poor by default       | Built-in               |
+| Performance   | Manual optimization   | Automatic              |
+
+## When to use which?
+
+Use **React** when building SPAs (Single Page Apps) like dashboards.
+
+Use **Next.js** when you need SEO, performance, or full-stack features.

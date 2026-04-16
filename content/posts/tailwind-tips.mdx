@@ -1,0 +1,51 @@
+---
+title: "10 Tailwind CSS Tips That Will Save You Hours"
+date: "2024-04-08"
+tags: ["tailwind", "css", "tips"]
+excerpt: "After building multiple projects with Tailwind CSS, here are the 10 tips I wish I knew earlier that completely changed how I write styles."
+author: "Alisha Banka"
+---
+
+## 1. Use `group` for parent-child hover effects
+
+Instead of writing custom CSS, use Tailwind's `group` utility:
+```html
+<div class="group">
+  <p class="opacity-0 group-hover:opacity-100">
+    Visible on parent hover!
+  </p>
+</div>
+```
+
+## 2. `clsx` for conditional classes
+
+Never concatenate class strings manually:
+```jsx
+import clsx from "clsx";
+
+<div className={clsx(
+  "px-4 py-2 rounded",
+  isActive ? "bg-blue-500" : "bg-gray-200"
+)} />
+```
+
+## 3. `line-clamp` for text truncation
+
+Truncate text to specific number of lines:
+```html
+<p class="line-clamp-3">
+  This long text will be truncated after 3 lines...
+</p>
+```
+
+## 4. Use `@apply` sparingly
+
+Only use `@apply` for truly reusable base styles,
+not as a way to avoid writing Tailwind classes.
+
+## 5. Dark mode with `dark:` prefix
+```html
+<div class="bg-white dark:bg-gray-900">
+  Works automatically with dark mode!
+</div>
+```

@@ -1,0 +1,61 @@
+---
+title: "Essential Git Commands Every Developer Must Know"
+date: "2024-04-15"
+tags: ["git", "github", "terminal"]
+excerpt: "Git can be overwhelming at first, but these essential commands cover 90% of what you'll use daily as a developer."
+author: "Alisha Banka"
+---
+
+## Setup
+
+```bash
+# Set your identity
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+## Starting a Project
+
+```bash
+git init                  # initialize new repo
+git clone <url>           # clone existing repo
+```
+
+## Daily Workflow
+
+```bash
+git status                # see what changed
+git add .                 # stage all changes
+git add filename          # stage specific file
+git commit -m "message"   # save snapshot
+git push                  # upload to GitHub
+git pull                  # download latest changes
+```
+
+## Branching
+
+```bash
+git branch                        # list branches
+git branch feature-name           # create branch
+git checkout feature-name         # switch branch
+git checkout -b feature-name      # create + switch
+git merge feature-name            # merge into current
+git branch -d feature-name        # delete branch
+```
+
+## Undoing Things
+
+```bash
+git restore filename      # discard unstaged changes
+git reset HEAD~1          # undo last commit (keep changes)
+git revert <commit-hash>  # safely undo a commit
+```
+
+## Useful Shortcuts
+
+```bash
+git log --oneline         # compact commit history
+git diff                  # see unstaged changes
+git stash                 # temporarily save changes
+git stash pop             # restore stashed changes
+```
